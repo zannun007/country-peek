@@ -12,7 +12,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/country/:name" element={<div>Country Page Placeholder</div>} />
           <Route path="/favourites" element={<div>Favourites Page Placeholder</div>} />
-          <Route path="*" element={<NotFound />} />
+          <Route path="*" element={<NotFound />} />  //add//
         </Routes>
       </main>
     </BrowserRouter>
